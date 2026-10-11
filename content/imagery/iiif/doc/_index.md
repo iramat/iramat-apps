@@ -59,11 +59,11 @@ Ces solutions sont utilisées par l'IRAMAT: zoom profond[^2], métadonnées[^4] 
   </tr>
   <tr>
     <td><b>Annotations</b></td>
-    <td><b>XXXX</b></td>
+    <td><b>Comparaisons</b></td>
   </tr>
   <tr>
     <td>Annotation de régions de l'image qui peuvent être partagées indépendamment sans perte du contexte (l'image entière)</td>
-    <td></td>
+    <td>Superposition de 2+ images avec un curseur de comparaison permettant de comparer deux états d’un même objet</td>
   </tr>
   <tr>
     <td style="text-align: center; vertical-align: middle;"> 
@@ -75,7 +75,16 @@ Ces solutions sont utilisées par l'IRAMAT: zoom profond[^2], métadonnées[^4] 
           </iframe>
          <br> Annotations IIIF sur une scramasaxe du 6<sup>e</sup> s. CE, trouvée dans une inhumation (Alsace, France)
     </td>
-    <td></td>
+    <td style="text-align: center; vertical-align: middle;"> 
+          <iframe
+            src="https://iramat-apps.cnrs.fr/view/_test/barre531_compare_landing.html"
+            width="100%"
+            height="540"
+            style="border:none;">
+          </iframe>
+         <br> <em>Currency bar</em> gauloise avant et après attaques + interprétation archaéométrique
+    </td>
+    </td>
   </tr>
 </table>
 
