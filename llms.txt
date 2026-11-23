@@ -6,7 +6,6 @@
 - [About Iramat-apps](https://iramat.github.io/iramat-apps/about/): 
 - [Documentation générale](https://iramat.github.io/iramat-apps/docs/): Browse guides and reference documentation that explain how to use this site’s features, configure Doks, and publish clear, user-focused content.
 - [GeoServer](https://iramat.github.io/iramat-apps/geoserver/): My IIIF collection
-- [IIIF](https://iramat.github.io/iramat-apps/iiif-old/): My IIIF collection
 - [Imagerie](https://iramat.github.io/iramat-apps/imagery/): My IIIF collection
 - [LOD](https://iramat.github.io/iramat-apps/lod/): My LOD collection
 - [Numismatique](https://iramat.github.io/iramat-apps/numi/): My IIIF collection
@@ -49,40 +48,6 @@
 
 - [Exemples de WMS](https://iramat.github.io/iramat-apps/geoserver/examples/wms/): My IIIF collection
 - [Exemples de WFS](https://iramat.github.io/iramat-apps/geoserver/examples/wfs/): My IIIF collection
-
-## IIIF
-
-> My IIIF collection
-
-- [Documentation IIIF](https://iramat.github.io/iramat-apps/iiif-old/doc/): My IIIF collection
-- [Exemples de IIIF](https://iramat.github.io/iramat-apps/iiif-old/examples/): My IIIF collection
-- [Liste des visualiseurs IIIF](https://iramat.github.io/iramat-apps/iiif-old/list/): My IIIF collection
-- [Webservices IIIF](https://iramat.github.io/iramat-apps/iiif-old/webservices/): My IIIF collection
-
-### Documentation IIIF
-
-> My IIIF collection
-
-
-### Exemples de IIIF
-
-> My IIIF collection
-
-- [Collection](https://iramat.github.io/iramat-apps/iiif-old/examples/collection/): My IIIF collection
-- [Compare](https://iramat.github.io/iramat-apps/iiif-old/examples/compare/): My IIIF collection
-- [Séquence](https://iramat.github.io/iramat-apps/iiif-old/examples/sequence/): My IIIF collection
-
-### Liste des visualiseurs IIIF
-
-> My IIIF collection
-
-
-### Webservices IIIF
-
-> My IIIF collection
-
-- [iiif-compare](https://iramat.github.io/iramat-apps/iiif-old/webservices/iiif-compare/): Documentation du webservice
-- [iiif-loader](https://iramat.github.io/iramat-apps/iiif-old/webservices/iiif-loader/): Documentation du webservice
 
 ## Imagerie
 
