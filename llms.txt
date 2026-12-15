@@ -53,8 +53,14 @@
 
 > My IIIF collection
 
+- [Interopérabilité (générale)](https://iramat.github.io/iramat-apps/imagery/lod/): My IIIF collection
 - [IIIF](https://iramat.github.io/iramat-apps/imagery/iiif/): My IIIF collection
 - [RTI](https://iramat.github.io/iramat-apps/imagery/rti/): My IIIF collection
+
+### Interopérabilité (générale)
+
+> My IIIF collection
+
 
 ### IIIF
 
@@ -62,8 +68,6 @@
 
 - [Documentation IIIF](https://iramat.github.io/iramat-apps/imagery/iiif/doc/): My IIIF collection
 - [Exemples de IIIF](https://iramat.github.io/iramat-apps/imagery/iiif/examples/): My IIIF collection
-- [Liste des visualiseurs IIIF](https://iramat.github.io/iramat-apps/imagery/iiif/list/): My IIIF collection
-- [Webservices IIIF](https://iramat.github.io/iramat-apps/imagery/iiif/webservices/): My IIIF collection
 
 ### RTI
 
@@ -71,7 +75,6 @@
 
 - [Documentation RTI](https://iramat.github.io/iramat-apps/imagery/rti/doc/): My RTI collection
 - [Exemples de RTI](https://iramat.github.io/iramat-apps/imagery/rti/examples/): My IIIF collection
-- [Webservices RTI](https://iramat.github.io/iramat-apps/imagery/rti/webservices/): My IIIF collection
 
 ## LOD
 
@@ -98,7 +101,7 @@
 
 > My IIIF collection
 
-- [Métadonnées liées aux images](https://iramat.github.io/iramat-apps/lod/metadata/images/): Documentation du webservice
+- [Métadonnées des images](https://iramat.github.io/iramat-apps/lod/metadata/images/): Documentation du webservice
 - [Métadonnées liées aux objets physiques](https://iramat.github.io/iramat-apps/lod/metadata/objets_physiques/): Documentation du webservice
 
 ## Numismatique
