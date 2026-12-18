@@ -1,5 +1,5 @@
 ---
-title: "Métadonnées liées aux images"
+title: "Métadonnées des images"
 date: 2026-02-17T13:03:14+01:00
 description: "Documentation du webservice"
 draft: false

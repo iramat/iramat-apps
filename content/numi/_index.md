@@ -24,5 +24,5 @@ params:
 
 ---
 
-Cette section regroupe les informations portant sur les applications informatiques utilisées pour la numismatiques ([Numishare](./numishare/), etc.).
+Cette section regroupe les informations portant sur les applications informatiques utilisées pour la numismatiques ([Numishare](./it/), etc.).
 

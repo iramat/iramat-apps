@@ -10,7 +10,7 @@
     {{ $pages := union .Sections .RegularPages }}
     {{ if $pages }}
       <div class="iiif-columns">
-        {{ range $pages.ByTitle }}
+        {{ range $pages.ByWeight }}
           <div class="iiif-column">
             <a href="{{ .RelPermalink }}">{{ .Title }}</a>
           </div>

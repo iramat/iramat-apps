@@ -6,7 +6,7 @@ layout: "docs"
 summary: ""
 date: 2023-09-07T16:12:03+02:00
 lastmod: 2023-09-07T16:12:03+02:00
-draft: false
+draft: yes
 weight: 999
 toc: true
 params:
@@ -19,6 +19,16 @@ params:
     title: "Documentation"
     iconName: "book"
     startUrl: "/docs/guides/example-guide/"
+# exclusion
+build:
+  render: never
+  list: never
+  publishResources: false
+cascade:
+  build:
+    render: never
+    list: never
+    publishResources: false
 ---
 
 {{< callout context="warning" title="HS" icon="outline/info-circle" >}}

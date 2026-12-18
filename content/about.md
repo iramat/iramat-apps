@@ -3,7 +3,7 @@ title: "About Iramat-apps"
 description: ""
 summary: ""
 date: 2023-09-07T17:19:07+02:00
-lastmod: 2026-02-16T15:33:59+01:00
+lastmod: 2026-10-25T15:33:59+01:00
 draft: false
 type: "legal"
 params:
@@ -16,7 +16,7 @@ params:
 
 <center>
 
-{{< simple-img src="/logo.png" alt="how-to-cite1" width="90" >}}
+{{< simple-img src="/img/logo.png" alt="how-to-cite1" width="90" >}}
 
 </center>
 

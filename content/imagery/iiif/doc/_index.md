@@ -26,7 +26,7 @@ Le IIIF (_International Image Interoperability Framework_) est un standard ouver
 
 ## Fonctionnalités clés
 
-Ces solutions sont utilisées par l'IRAMAT: zoom profond[^2], métadonnées[^4] et annotations[^3]. Les images IIIF peuvent aussi être réunies en séquences et collections ([exemples](../examples/)).
+Ces solutions sont utilisées par l'IRAMAT: zoom profond[^2], métadonnées[^4], annotations[^3] et comparaisons[^5]. Les images IIIF peuvent aussi être réunies en séquences et collections ([exemples](../examples/)).
 
 <table>
   <tr>
@@ -89,9 +89,10 @@ Ces solutions sont utilisées par l'IRAMAT: zoom profond[^2], métadonnées[^4] 
 </table>
 
 [^1]: Exemples de cas d’usage: collections culturelles et scientifiques éparpillées, caractérisation de métallographies, etc.
-[^2]: source: <https://iramat-apps.cnrs.fr/view/_test/barre531ober-deepzoom_landing_ex.html>
-[^3]: source: <https://iramat-apps.cnrs.fr/view/acies/seax_sample_process.html>
-[^4]: source: <https://iramat-apps.cnrs.fr/view/numismatic/1986.416_landing_attribution.html>
+[^2]: Eexemple _deep zoom_, source: <https://iramat-apps.cnrs.fr/view/_test/barre531ober-deepzoom_landing_ex.html>
+[^3]: Exemple annotation, source: <https://iramat-apps.cnrs.fr/view/acies/seax_sample_process.html>
+[^4]: Exemple attribution, source: <https://iramat-apps.cnrs.fr/view/numismatic/1986.416_landing_attribution.html>
+[^5]: Exemple _slider_, source: <https://iramat-apps.cnrs.fr/view/_test/barre531_compare_landing.html>
 
 
 

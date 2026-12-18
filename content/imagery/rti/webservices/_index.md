@@ -19,6 +19,15 @@ params:
     title: "Documentation"
     iconName: "book"
     startUrl: "/docs/guides/example-guide/"
+build:
+  render: never
+  list: never
+  publishResources: false
+cascade:
+  build:
+    render: never
+    list: never
+    publishResources: false
 ---
 
 {{< callout context="warning" title="HS" icon="outline/info-circle" >}}

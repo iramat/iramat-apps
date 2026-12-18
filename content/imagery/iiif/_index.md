@@ -6,7 +6,7 @@ summary: ""
 date: 2023-09-07T16:12:03+02:00
 lastmod: 2023-09-07T16:12:03+02:00
 draft: false
-weight: 999
+weight: 20
 toc: true
 params:
   seo:
@@ -24,6 +24,6 @@ params:
 
 ---
 
-Cette section présente des [exemples](./examples/) des fonctionalités IIIF, de la [documentation](./doc/) -- notamment pour les [metadonnées](./doc/metadata/) des images, les [webservices](./webservices/) qui permettent de faire tout ou partie de la mise en ligne d'image IIIF, ainsi que la liste des [visualiseurs IIIF](./list/) déjà existants.
+Cette section présente des [exemples](./examples/) des fonctionalités IIIF, de la [documentation](./doc/) -- notamment pour les [metadonnées](/lod/metadata/images/) des images, les [webservices](./webservices/) qui permettent de faire tout ou partie de la mise en ligne d'image IIIF, ainsi que la liste des [visualiseurs IIIF](./list/) déjà existants.
 
 [^1]: `ISO 21127:2019`.

@@ -59,7 +59,7 @@
   weight = 20
 
 [[main]]
-  name = "LOD"
+  name = "Linked Open Data"
   url = "/lod/"
 # url = "/docs/1.0/prologue/introduction/"
   weight = 30
@@ -143,7 +143,7 @@
 
 [[footer]]
   name = "About"
-  url = "/privacy/"
+  url = "/about/"
   weight = 10
 
 # [[footer]]

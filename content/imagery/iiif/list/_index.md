@@ -17,6 +17,16 @@ params:
     title: "Documentation"
     iconName: "book"
     startUrl: "/docs/guides/example-guide/"
+# exclusion
+build:
+  render: never
+  list: never
+  publishResources: false
+cascade:
+  build:
+    render: never
+    list: never
+    publishResources: false
 ---
 
 Les visualiseurs IIIF ( _IIIF viewers_, ou _Presentation API_) sont classés par `project-collection`. Par exemple `arl-x-s-1_side-1` est un objet du projet `acies`.
