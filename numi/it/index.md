@@ -1,6 +1,6 @@
 # Système d'informationLorem Ipsum
 
-L'IRAMAT s'appuie sur la [pile logicielle Numishare](#numishare) et l'[ontologie Nomisma](#nomisma)
+L'IRAMAT s'appuie sur la [pile logicielle Numishare](#numishare) et l'[ontologie Nomisma](#nomisma) pour la gestion des données numismatiques.
 
 ## Numishare
 
@@ -23,7 +23,7 @@ Conçu pour le Web sémantique, _Numishare_ repose principalement sur les techno
 
 ### Technologies implémentées
 
-C'est _add-ons_ Numishare ont été développés à l'IRAMAT:
+Ces _add-ons_ Numishare ont été développés à l'IRAMAT:
 
 1. Les données physico-chimiques d'une monnaie, enregistrées dans la <a href="https://iramat.github.io/chips/docs/" target="_blank">BDD CHIPS</a>, peuvent être intégrées dans la fiche de la monnaie, par exemple pour la monnaie ALM_1067 : <br> 
 
@@ -64,6 +64,7 @@ C'est _add-ons_ Numishare ont été développés à l'IRAMAT:
     </tr>
   </tbody>
 </table>
+
 
 ### À l'IRAMAT
 
