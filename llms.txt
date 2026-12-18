@@ -108,7 +108,7 @@
 
 > My IIIF collection
 
-- [Numishare](https://iramat.github.io/iramat-apps/numi/numishare/): My IIIF collection
+- [Système d'information](https://iramat.github.io/iramat-apps/numi/it/): My IIIF collection
 
 ## RTI
 
